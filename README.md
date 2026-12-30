@@ -20,6 +20,10 @@
 
 A free notebook-style habit tracker. Write what you did today, what was special about it, and track any habit you like. No account needed, and everything stays on your device.
 
+#### 🧙 Also try: [Habit Wizard](https://priyabnsal.github.io/daily-habit-widget/)
+
+A colourful one-page dashboard for steps, water, sleep, food and weight, with streaks and a daily progress ring. No account needed, and everything stays in your browser. [See the code](https://github.com/priyabnsal/daily-habit-widget)
+
 ---
 
 #### 📓 My month on GitHub
