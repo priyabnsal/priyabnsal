@@ -16,6 +16,12 @@
 
 ---
 
+#### 🌱 Try my app: [Dotted Days](https://dotted-days.github.io)
+
+A free notebook-style habit tracker. Write what you did today, what was special about it, and track any habit you like. No account needed, and everything stays on your device.
+
+---
+
 #### 📓 My month on GitHub
 
 [![My month on GitHub, as a notebook page](dotted-days.svg)](https://github.com/marketplace/actions/dotted-days-notebook)
