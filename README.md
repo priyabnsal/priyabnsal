@@ -13,3 +13,9 @@
  
  #### 🛠 Tech Stack
  `C#` `.NET Core` `Python` `Java` `Azure` `Kubernetes` `Cosmos DB` `Kusto/KQL` `React`
+
+---
+
+#### 📓 My month on GitHub
+
+[![My month on GitHub, as a notebook page](dotted-days.svg)](https://github.com/marketplace/actions/dotted-days-notebook)
